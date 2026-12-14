@@ -20,6 +20,12 @@ pip install creditferry
 ### TypeScript / Node.js
 
 ```bash
+npm install https://github.com/creditferry/sdks/releases/download/typescript-v0.1.0/creditferry-0.1.0.tgz
+```
+
+Or build from source:
+
+```bash
 cd typescript
 npm ci
 npm run build
