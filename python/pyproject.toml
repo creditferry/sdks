@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creditferry"
+version = "0.1.0"
+description = "Async Python SDK for the CreditFerry credit wallet API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "CreditFerry", email = "support@creditferry.dev" }]
+keywords = ["creditferry", "credits", "wallet", "billing", "ledger", "stripe", "apple", "google-play"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Typing :: Typed",
+]
+dependencies = [
+    "httpx>=0.28,<1",
+    "pydantic>=2,<3",
+]
+
+[project.urls]
+Homepage = "https://creditferry.dev"
+Documentation = "https://creditferry.dev/docs"
+Repository = "https://github.com/creditferry/sdks"
+Issues = "https://github.com/creditferry/sdks/issues"
+
+[tool.setuptools.package-data]
+creditferry = ["py.typed"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

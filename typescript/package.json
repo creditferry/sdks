@@ -1,0 +1,53 @@
+{
+  "name": "creditferry",
+  "version": "0.1.0",
+  "description": "TypeScript and Node.js SDK for the CreditFerry credit wallet API",
+  "license": "MIT",
+  "homepage": "https://creditferry.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/creditferry/sdks.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/creditferry/sdks/issues",
+    "email": "support@creditferry.dev"
+  },
+  "keywords": [
+    "creditferry",
+    "credits",
+    "wallet",
+    "billing",
+    "ledger",
+    "stripe",
+    "apple",
+    "google-play"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.ts",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "~5.9.3"
+  }
+}
